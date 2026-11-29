@@ -13,10 +13,10 @@
 
 I build **AI automations, agents and chatbots** that take repetitive work off a team's plate — and I make sure they run reliably in production, not just in a demo.
 
-- 🤖 Heavy **Claude / Claude Code** user — I ship fast and review and test everything the AI writes
+- 🤖 Heavy **Claude / Claude Code** user, I ship fast and review and test everything the AI writes
 - 🎓 Software Engineering student at UNIVAG (Brazil)
 - 🛠️ Built and launched my own AI-powered SaaS platform (**Prazzo**), from architecture to deployment
-- 🌎 Languages: Portuguese (native) · English · Spanish (basic)
+- 🌎 Languages: Portuguese (native) · English · Spanish (intermediate)
 
 ### 💼 What I build
 
