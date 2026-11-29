@@ -16,7 +16,7 @@ I build **AI automations, agents and chatbots** that take repetitive work off a 
 
 - 🤖 Heavy **Claude / Claude Code** user — I ship fast and review and test everything the AI writes
 - 🎓 Software Engineering student at UNIVAG (Brazil)
-- 🛠️ Built **Prazzo**, an AI-powered web platform, as a portfolio project — from architecture to deployment
+- 🛠️ Shipped client projects for medical practices (**InfectoMT**, **InfectoInsight**) and built **Prazzo**, a legal SaaS, as a portfolio project
 - 🌎 Languages: Portuguese (native) · English · Spanish (intermediate)
 
 ### 💼 What I build
@@ -39,12 +39,34 @@ I build **AI automations, agents and chatbots** that take repetitive work off a 
 
 ### 📂 Featured projects
 
-| Project | Description | Stack |
-|---|---|---|
-| **Prazzo** | AI-powered web platform *(portfolio project)*, built end to end | Full-stack · AI |
-| **[InfectoMT](https://infecto-mt-saas.vercel.app)** | Medical education SaaS for an infectious-disease specialist: clinical library, calculators and **Infecto IA**, an AI assistant that answers from official sources, with free and paid plans *(client project)* | Next.js · TypeScript · AI |
-| **[InfectoInsight](https://infectoinsight.netlify.app)** | Conversion-focused landing page for an infectious-disease & tropical medicine practice: WhatsApp booking, FAQ, LGPD section and SEO *(client project)* | Web design · Landing page |
-| 🔜 More coming soon | n8n lead-gen workflow · WhatsApp AI chatbot · Voice AI agent | n8n · Claude · Twilio |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://infecto-mt-saas.vercel.app"><img src="assets/infectomt_home.jpg" alt="InfectoMT home page"></a>
+<h4>InfectoMT — Medical SaaS with AI Assistant</h4>
+<sub><i>Client project</i></sub><br>
+Platform for an infectious-disease specialist: clinical library, medical calculators, free/paid plans and <b>Infecto IA</b>, an assistant that answers only from official sources.<br><br>
+<b>Stack:</b> Next.js · TypeScript · LLM API · Vercel<br>
+🔗 <a href="https://infecto-mt-saas.vercel.app">Live site</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://infectoinsight.netlify.app"><img src="assets/infectoinsight_hero.jpg" alt="InfectoInsight home page"></a>
+<h4>InfectoInsight — Medical Clinic Landing Page</h4>
+<sub><i>Client project</i></sub><br>
+Conversion-focused landing page for an infectious-disease &amp; tropical medicine practice: WhatsApp booking, specialty tabs, interactive FAQ and an LGPD (data privacy) section.<br><br>
+<b>Stack:</b> Responsive front-end · On-page SEO · Netlify<br>
+🔗 <a href="https://infectoinsight.netlify.app">Live site</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://prazzo.vercel.app"><img src="assets/prazzo_home.jpg" alt="Prazzo home page"></a>
+<h4>Prazzo — Legal SaaS with AI Case Summaries</h4>
+<sub><i>Portfolio project</i></sub><br>
+SaaS for solo lawyers and small law firms: deadline alerts, AI case summaries, recurring billing and integration with 90+ Brazilian courts via the CNJ/DataJud API.<br><br>
+<b>Stack:</b> Next.js · LLM API · REST APIs · Vercel<br>
+🔗 <a href="https://prazzo.vercel.app">Live site</a>
+</td>
+</tr>
+</table>
 
 ### 📫 Let's work together
 
