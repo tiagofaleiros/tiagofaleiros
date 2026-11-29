@@ -4,7 +4,8 @@
 <p align="center">
   <a href="https://www.upwork.com/freelancers/~01ce722bd360d18e22"><img src="https://img.shields.io/badge/Hire%20me%20on-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork"></a>
   <img src="https://img.shields.io/badge/Based%20in-Cuiab%C3%A1%2C%20Brazil-009c3b?style=for-the-badge" alt="Based in Cuiabá, Brazil">
-  <img src="https://img.shields.io/badge/Open%20to-Freelance-blue?style=for-the-badge" alt="Open to freelance">
+  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Full--time-blue?style=for-the-badge" alt="Open to freelance and full-time">
+  <a href="https://www.linkedin.com/in/tiagofaleiros-ai/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ---
@@ -13,9 +14,9 @@
 
 I build **AI automations, agents and chatbots** that take repetitive work off a team's plate — and I make sure they run reliably in production, not just in a demo.
 
-- 🤖 Heavy **Claude / Claude Code** user, I ship fast and review and test everything the AI writes
+- 🤖 Heavy **Claude / Claude Code** user — I ship fast and review and test everything the AI writes
 - 🎓 Software Engineering student at UNIVAG (Brazil)
-- 🛠️ Built and launched my own AI-powered SaaS platform (**Prazzo**), from architecture to deployment
+- 🛠️ Built **Prazzo**, an AI-powered web platform, as a portfolio project — from architecture to deployment
 - 🌎 Languages: Portuguese (native) · English · Spanish (intermediate)
 
 ### 💼 What I build
@@ -40,10 +41,12 @@ I build **AI automations, agents and chatbots** that take repetitive work off a 
 
 | Project | Description | Stack |
 |---|---|---|
-| **Prazzo** | AI-powered web platform — my own SaaS, built and launched end to end | Full-stack · AI |
+| **Prazzo** | AI-powered web platform *(portfolio project)*, built end to end | Full-stack · AI |
 | **InfectoMT** | SaaS for an infectious-disease medical practice, with AI subscription features *(private client project)* | TypeScript · AI |
 | 🔜 More coming soon | n8n lead-gen workflow · WhatsApp AI chatbot · Voice AI agent | n8n · Claude · Twilio |
 
 ### 📫 Let's work together
 
-Have a process that's eating your team's time? **[Send me a message on Upwork](https://www.upwork.com/freelancers/~01ce722bd360d18e22)** and I'll reply with a clear plan, timeline and fixed price.
+I'm open to **freelance projects** and **full-time / contract roles** in AI engineering, automation or full-stack development.
+
+Have a process that's eating your team's time? **[Send me a message on Upwork](https://www.upwork.com/freelancers/~01ce722bd360d18e22)** and I'll reply with a clear plan, timeline and fixed price — or connect with me on **[LinkedIn](https://www.linkedin.com/in/tiagofaleiros-ai/)**.
