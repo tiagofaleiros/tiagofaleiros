@@ -42,7 +42,8 @@ I build **AI automations, agents and chatbots** that take repetitive work off a 
 | Project | Description | Stack |
 |---|---|---|
 | **Prazzo** | AI-powered web platform *(portfolio project)*, built end to end | Full-stack · AI |
-| **InfectoMT** | SaaS for an infectious-disease medical practice, with AI subscription features *(private client project)* | TypeScript · AI |
+| **[InfectoMT](https://infecto-mt-saas.vercel.app)** | Medical education SaaS for an infectious-disease specialist: clinical library, calculators and **Infecto IA**, an AI assistant that answers from official sources, with free and paid plans *(client project)* | Next.js · TypeScript · AI |
+| **[InfectoInsight](https://infectoinsight.netlify.app)** | Conversion-focused landing page for an infectious-disease & tropical medicine practice: WhatsApp booking, FAQ, LGPD section and SEO *(client project)* | Web design · Landing page |
 | 🔜 More coming soon | n8n lead-gen workflow · WhatsApp AI chatbot · Voice AI agent | n8n · Claude · Twilio |
 
 ### 📫 Let's work together
