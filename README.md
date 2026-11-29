@@ -16,7 +16,7 @@ I build **AI automations, agents and chatbots** that take repetitive work off a 
 
 - 🤖 Heavy **Claude / Claude Code** user — I ship fast and review and test everything the AI writes
 - 🎓 Software Engineering student at UNIVAG (Brazil)
-- 🛠️ Shipped client projects for medical practices (**InfectoMT**, **InfectoInsight**) and built **Prazzo**, a legal SaaS, as a portfolio project
+- 🛠️ Built portfolio projects for medical practices (**InfectoMT**, **InfectoInsight**) and **Prazzo**, a legal SaaS — from architecture to deployment
 - 🌎 Languages: Portuguese (native) · English · Spanish (intermediate)
 
 ### 💼 What I build
@@ -44,7 +44,7 @@ I build **AI automations, agents and chatbots** that take repetitive work off a 
 <td width="33%" valign="top">
 <a href="https://infecto-mt-saas.vercel.app"><img src="assets/infectomt_home.jpg" alt="InfectoMT home page"></a>
 <h4>InfectoMT — Medical SaaS with AI Assistant</h4>
-<sub><i>Client project</i></sub><br>
+<sub><i>Portfolio project</i></sub><br>
 Platform for an infectious-disease specialist: clinical library, medical calculators, free/paid plans and <b>Infecto IA</b>, an assistant that answers only from official sources.<br><br>
 <b>Stack:</b> Next.js · TypeScript · LLM API · Vercel<br>
 🔗 <a href="https://infecto-mt-saas.vercel.app">Live site</a>
@@ -52,7 +52,7 @@ Platform for an infectious-disease specialist: clinical library, medical calcula
 <td width="33%" valign="top">
 <a href="https://infectoinsight.netlify.app"><img src="assets/infectoinsight_hero.jpg" alt="InfectoInsight home page"></a>
 <h4>InfectoInsight — Medical Clinic Landing Page</h4>
-<sub><i>Client project</i></sub><br>
+<sub><i>Portfolio project</i></sub><br>
 Conversion-focused landing page for an infectious-disease &amp; tropical medicine practice: WhatsApp booking, specialty tabs, interactive FAQ and an LGPD (data privacy) section.<br><br>
 <b>Stack:</b> Responsive front-end · On-page SEO · Netlify<br>
 🔗 <a href="https://infectoinsight.netlify.app">Live site</a>
